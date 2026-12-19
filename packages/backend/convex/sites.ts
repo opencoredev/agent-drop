@@ -439,7 +439,7 @@ async function step(
     await ctx.db.patch(site._id, {
       currentKey: state.key,
       kind: state.kind,
-      title: state.title ?? site.title,
+      title: state.title,
       contentType: state.contentType,
       byteSize: state.byteSize,
       updatedAt: now,
